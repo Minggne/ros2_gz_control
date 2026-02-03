@@ -121,11 +121,3 @@ ros2 topic list
 # Kiểm tra Python dependencies
 pip list | grep -E "rclpy|nav_msgs|geometry_msgs|pymap3d"
 ```
-
-## Tác Giả
-
-[Tên của bạn]
-
-## License
-
-[Loại license của bạn]
